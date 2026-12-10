@@ -7,7 +7,7 @@
 
     <groupId>net.obvj</groupId>
     <artifactId>junit-utils</artifactId>
-    <version>1.10.1-SNAPSHOT</version>
+    <version>1.11.1-SNAPSHOT</version>
     <name>junit-utils</name>
     <description>Common utilities for working with JUnit</description>
     <url>https://obvj.net/junit-utils</url>
@@ -25,7 +25,7 @@
             <email>oswaldo.bapvic.jr@outlook.com</email>
             <organizationUrl>https://obvj.net</organizationUrl>
             <roles>
-                <role>developer</role>
+                <role>lead developer</role>
             </roles>
         </developer>
     </developers>

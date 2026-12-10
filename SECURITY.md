@@ -2,12 +2,12 @@
 
 ## Supported Versions
 
-| Version     | JDK version(s) | JUnit version(s) | Supported          |
-| ----------- | -------------- | ---------------- | ------------------ |
-| **1.10.0**  | 8, 11, 17, 21  | 5+               | :white_check_mark: |
-| 1.7.0~1.9.0 | n/a            | n/a              | :x:                |
-| **1.6.1**   | 8, 11, 17, 21  | 4, 5+            | :white_check_mark: |
-| < 1.6.1     | n/a            | n/a              | :x:                |
+| Version      | JDK version(s)    | JUnit version(s) | Supported          |
+| ------------ | ----------------- | ---------------- | ------------------ |
+| **1.11.0**   | 8, 11, 17, 21, 25 | 5+               | :white_check_mark: |
+| 1.7.0~1.10.0 | n/a               | n/a              | :x:                |
+| **1.6.1**    | 8, 11, 17, 21     | 4, 5+            | :white_check_mark: |
+| < 1.6.1      | n/a               | n/a              | :x:                |
 
 
 ## Reporting a Vulnerability
